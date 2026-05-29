@@ -30,7 +30,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 19.55444444444444,
-    "finalSpacePct": 0.5149972200275069
+    "finalSpacePct": 0.5149972200275069,
+    "amazonImageLocal": "assets/images/dd1065a663ebef5c.jpg",
+    "offerImageLocal": "assets/images/86ae4f80f061d359.jpg"
   },
   {
     "asin": "B0723FXC74",
@@ -64,7 +66,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 6.979999999999997,
-    "finalSpacePct": 0.290954564401834
+    "finalSpacePct": 0.290954564401834,
+    "amazonImageLocal": "assets/images/4c86d7d55bacb34d.jpg",
+    "offerImageLocal": "assets/images/0314248a3985a88d.jpg"
   },
   {
     "asin": "B0829DCVN6",
@@ -98,7 +102,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 7.831111111111114,
-    "finalSpacePct": 0.19582673446139318
+    "finalSpacePct": 0.19582673446139318,
+    "amazonImageLocal": "assets/images/1193647ecb3b0a7a.jpg",
+    "offerImageLocal": "assets/images/f016061921d6c234.jpg"
   },
   {
     "asin": "B002M782UO",
@@ -131,7 +137,9 @@
     ],
     "soldOut": 2,
     "finalSpaceUsd": 3.25222222222222,
-    "finalSpacePct": 0.1626924573397809
+    "finalSpacePct": 0.1626924573397809,
+    "amazonImageLocal": "assets/images/64140b10e3a19971.jpg",
+    "offerImageLocal": "assets/images/57e177a5e85067f1.jpg"
   },
   {
     "asin": "B075QZHDTF",
@@ -164,7 +172,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 28.991111111111113,
-    "finalSpacePct": 0.4835881753312946
+    "finalSpacePct": 0.4835881753312946,
+    "amazonImageLocal": "assets/images/a71f01e7467808f5.jpg",
+    "offerImageLocal": "assets/images/99a2ca14badcc5f0.jpg"
   },
   {
     "asin": "B07WBTRRMT",
@@ -195,7 +205,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 14.377222222222223,
-    "finalSpacePct": 0.5143907771814749
+    "finalSpacePct": 0.5143907771814749,
+    "amazonImageLocal": "assets/images/b8cf8f4cb637e7b5.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B09XQR4HTH",
@@ -226,7 +238,9 @@
     ],
     "soldOut": 225,
     "finalSpaceUsd": 8.803055555555558,
-    "finalSpacePct": 0.35240414553865324
+    "finalSpacePct": 0.35240414553865324,
+    "amazonImageLocal": "assets/images/560a18dd567eea53.jpg",
+    "offerImageLocal": "assets/images/3e4dea6bee14249f.jpg"
   },
   {
     "asin": "B089W55YNJ",
@@ -260,7 +274,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 22.012222222222224,
-    "finalSpacePct": 0.4215285756840717
+    "finalSpacePct": 0.4215285756840717,
+    "amazonImageLocal": "assets/images/9c1540e0935be080.jpg",
+    "offerImageLocal": "assets/images/b16dacb3905ace45.jpg"
   },
   {
     "asin": "B085CMXR3V",
@@ -293,7 +309,9 @@
     ],
     "soldOut": 2,
     "finalSpaceUsd": 5.872222222222221,
-    "finalSpacePct": 0.1958060094105442
+    "finalSpacePct": 0.1958060094105442,
+    "amazonImageLocal": "assets/images/4a532050baa222c3.jpg",
+    "offerImageLocal": "assets/images/57e177a5e85067f1.jpg"
   },
   {
     "asin": "B0D7M8QB9Y",
@@ -326,7 +344,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 15.734444444444447,
-    "finalSpacePct": 0.4629139289333465
+    "finalSpacePct": 0.4629139289333465,
+    "amazonImageLocal": "assets/images/a37129017cdec361.jpg",
+    "offerImageLocal": "assets/images/86ae4f80f061d359.jpg"
   },
   {
     "asin": "B0C1R4PH5T",
@@ -357,7 +377,9 @@
     ],
     "soldOut": 225,
     "finalSpaceUsd": 8.373055555555556,
-    "finalSpacePct": 0.3351903745218397
+    "finalSpacePct": 0.3351903745218397,
+    "amazonImageLocal": "assets/images/08aa1d454c2671d9.jpg",
+    "offerImageLocal": "assets/images/3e4dea6bee14249f.jpg"
   },
   {
     "asin": "B08SW8GMZT",
@@ -390,7 +412,9 @@
     ],
     "soldOut": 276,
     "finalSpaceUsd": 5.25888888888889,
-    "finalSpacePct": 0.27707528392459907
+    "finalSpacePct": 0.27707528392459907,
+    "amazonImageLocal": "assets/images/778f55134510b911.jpg",
+    "offerImageLocal": "assets/images/d72d68ce6c72d876.jpg"
   },
   {
     "asin": "B0B87R9B9Y",
@@ -422,7 +446,9 @@
     ],
     "soldOut": 276,
     "finalSpaceUsd": 9.178888888888887,
-    "finalSpacePct": 0.367302476546174
+    "finalSpacePct": 0.367302476546174,
+    "amazonImageLocal": "assets/images/30c11eae1555176d.jpg",
+    "offerImageLocal": "assets/images/d72d68ce6c72d876.jpg"
   },
   {
     "asin": "B0F4FP2Y8H",
@@ -453,7 +479,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 24.57722222222223,
-    "finalSpacePct": 0.616279393736766
+    "finalSpacePct": 0.616279393736766,
+    "amazonImageLocal": "assets/images/3ae0ec6e74a7bd22.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0CXVCLXZL",
@@ -485,7 +513,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 31.200555555555546,
-    "finalSpacePct": 0.4522475076903254
+    "finalSpacePct": 0.4522475076903254,
+    "amazonImageLocal": "assets/images/4e08745f326f241f.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B07H7TW2Y6",
@@ -517,7 +547,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 13.210555555555556,
-    "finalSpacePct": 0.33067723543318034
+    "finalSpacePct": 0.33067723543318034,
+    "amazonImageLocal": "assets/images/e4cd98758a302704.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B0F6V6DDP6",
@@ -550,7 +582,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 7.985555555555553,
-    "finalSpacePct": 0.26627394316624053
+    "finalSpacePct": 0.26627394316624053,
+    "amazonImageLocal": "assets/images/3fc6f93f80ecf480.jpg",
+    "offerImageLocal": "assets/images/85a03ec61e89c3dd.jpg"
   },
   {
     "asin": "B0CTKHGN9D",
@@ -581,7 +615,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 4.897222222222222,
-    "finalSpacePct": 0.3034214511909679
+    "finalSpacePct": 0.3034214511909679,
+    "amazonImageLocal": "assets/images/bc4df19cf39dee97.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0F3J2S754",
@@ -614,7 +650,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 12.302222222222223,
-    "finalSpacePct": 0.4243608907286038
+    "finalSpacePct": 0.4243608907286038,
+    "amazonImageLocal": "assets/images/03076d471475fdc8.jpg",
+    "offerImageLocal": "assets/images/b16dacb3905ace45.jpg"
   },
   {
     "asin": "B08L6Z5MDN",
@@ -645,7 +683,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 11.087222222222222,
-    "finalSpacePct": 0.4107900045284262
+    "finalSpacePct": 0.4107900045284262,
+    "amazonImageLocal": "assets/images/08799fd867ffd91e.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0B9HP1LDV",
@@ -677,7 +717,9 @@
     ],
     "soldOut": 41,
     "finalSpaceUsd": 6.898888888888889,
-    "finalSpacePct": 0.3640574611550865
+    "finalSpacePct": 0.3640574611550865,
+    "amazonImageLocal": "assets/images/19152423d8fcd2ab.jpg",
+    "offerImageLocal": "assets/images/ee5bfcf5bec7a0c3.jpg"
   },
   {
     "asin": "B0D45VJ586",
@@ -710,7 +752,9 @@
     ],
     "soldOut": 2,
     "finalSpaceUsd": 5.8422222222222215,
-    "finalSpacePct": 0.19480567596606274
+    "finalSpacePct": 0.19480567596606274,
+    "amazonImageLocal": "assets/images/4aefa083a1ccff9e.jpg",
+    "offerImageLocal": "assets/images/57e177a5e85067f1.jpg"
   },
   {
     "asin": "B0FDGTWJBL",
@@ -742,7 +786,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 22.28055555555555,
-    "finalSpacePct": 0.4052483731457903
+    "finalSpacePct": 0.4052483731457903,
+    "amazonImageLocal": "assets/images/47f2ff8d221f9364.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B0DYF8D6WJ",
@@ -774,7 +820,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 11.420555555555557,
-    "finalSpacePct": 0.28587122792379366
+    "finalSpacePct": 0.28587122792379366,
+    "amazonImageLocal": "assets/images/b093544464f83c6d.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B0DXKPB3Z4",
@@ -804,7 +852,9 @@
     ],
     "soldOut": 2435,
     "finalSpaceUsd": 29.41833333333333,
-    "finalSpacePct": 0.6195942151081156
+    "finalSpacePct": 0.6195942151081156,
+    "amazonImageLocal": "assets/images/c067ece05d62f2ef.jpg",
+    "offerImageLocal": "assets/images/834cc490ef2e457f.jpg"
   },
   {
     "asin": "B0FM7MTM5W",
@@ -834,7 +884,9 @@
     ],
     "soldOut": 2435,
     "finalSpaceUsd": 29.26833333333333,
-    "finalSpacePct": 0.5856009070294784
+    "finalSpacePct": 0.5856009070294784,
+    "amazonImageLocal": "assets/images/433a0c5c533178d5.jpg",
+    "offerImageLocal": "assets/images/834cc490ef2e457f.jpg"
   },
   {
     "asin": "B0FL1V1LJ2",
@@ -865,7 +917,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 12.067222222222224,
-    "finalSpacePct": 0.46430250951220564
+    "finalSpacePct": 0.46430250951220564,
+    "amazonImageLocal": "assets/images/fa1d773de80dc108.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0FMK81N1M",
@@ -898,7 +952,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 12.835555555555556,
-    "finalSpacePct": 0.36683496872122195
+    "finalSpacePct": 0.36683496872122195,
+    "amazonImageLocal": "assets/images/23c7c9056d417938.jpg",
+    "offerImageLocal": "assets/images/85a03ec61e89c3dd.jpg"
   },
   {
     "asin": "B0G7YNH9SK",
@@ -930,7 +986,9 @@
     ],
     "soldOut": 10,
     "finalSpaceUsd": 34.437777777777775,
-    "finalSpacePct": 0.6044896924307139
+    "finalSpacePct": 0.6044896924307139,
+    "amazonImageLocal": "assets/images/51d33bddacb70a94.jpg",
+    "offerImageLocal": "assets/images/11c954857361cc93.jpg"
   },
   {
     "asin": "B0FMDMH63C",
@@ -962,7 +1020,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 13.180555555555559,
-    "finalSpacePct": 0.3295962879608792
+    "finalSpacePct": 0.3295962879608792,
+    "amazonImageLocal": "assets/images/da125cd208c1bfc0.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B0GQT7W48V",
@@ -993,7 +1053,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 18.007222222222225,
-    "finalSpacePct": 0.6263381642512078
+    "finalSpacePct": 0.6263381642512078,
+    "amazonImageLocal": "assets/images/1ab5b85bae86e444.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0GHLJGX7D",
@@ -1024,7 +1086,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 49.86722222222221,
-    "finalSpacePct": 0.7139187147061161
+    "finalSpacePct": 0.7139187147061161,
+    "amazonImageLocal": "assets/images/43fefa02a8535ad2.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B08NY9RYDG",
@@ -1055,7 +1119,9 @@
     ],
     "soldOut": 71,
     "finalSpaceUsd": 10.0,
-    "finalSpacePct": 0.37078235076010385
+    "finalSpacePct": 0.37078235076010385,
+    "amazonImageLocal": "assets/images/9c93f4dac28ca031.jpg",
+    "offerImageLocal": "assets/images/7994a697a094a28d.jpg"
   },
   {
     "asin": "B0FH6YL3XC",
@@ -1084,7 +1150,9 @@
     ],
     "soldOut": 871,
     "finalSpaceUsd": 9.222222222222221,
-    "finalSpacePct": 0.369036503490285
+    "finalSpacePct": 0.369036503490285,
+    "amazonImageLocal": "assets/images/624bf6bd2ff8771f.jpg",
+    "offerImageLocal": "assets/images/c974a3752c018b63.jpg"
   },
   {
     "asin": "B0DCK32SXQ",
@@ -1114,7 +1182,9 @@
     ],
     "soldOut": 689,
     "finalSpaceUsd": 6.623333333333333,
-    "finalSpacePct": 0.32012244240373766
+    "finalSpacePct": 0.32012244240373766,
+    "amazonImageLocal": "assets/images/0594e15219b72ae1.jpg",
+    "offerImageLocal": "assets/images/e3526b32c0eebe0f.jpg"
   },
   {
     "asin": "B0C7CV5CQR",
@@ -1145,7 +1215,9 @@
     ],
     "soldOut": 356,
     "finalSpaceUsd": 14.427222222222223,
-    "finalSpacePct": 0.49766202905216367
+    "finalSpacePct": 0.49766202905216367,
+    "amazonImageLocal": "assets/images/a1221ba4c77b7a43.jpg",
+    "offerImageLocal": "assets/images/b8652e0d12ab20ed.jpg"
   },
   {
     "asin": "B0DRCT5GQ1",
@@ -1178,7 +1250,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 5.0911111111111085,
-    "finalSpacePct": 0.1886295335721048
+    "finalSpacePct": 0.1886295335721048,
+    "amazonImageLocal": "assets/images/dde779b440bfb344.jpg",
+    "offerImageLocal": "assets/images/99a2ca14badcc5f0.jpg"
   },
   {
     "asin": "B0CJB3WCHW",
@@ -1210,7 +1284,9 @@
     ],
     "soldOut": 8,
     "finalSpaceUsd": 2.360555555555555,
-    "finalSpacePct": 0.09072081304979074
+    "finalSpacePct": 0.09072081304979074,
+    "amazonImageLocal": "assets/images/bfd5c4cb146b4ad5.jpg",
+    "offerImageLocal": "assets/images/639017f990f5022a.jpg"
   },
   {
     "asin": "B0732NXYNS",
@@ -1241,7 +1317,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 10.072777777777777,
-    "finalSpacePct": 0.4580617452377343
+    "finalSpacePct": 0.4580617452377343,
+    "amazonImageLocal": "assets/images/95c1c9154944d481.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B08223PQFX",
@@ -1274,7 +1352,9 @@
     ],
     "soldOut": 19,
     "finalSpaceUsd": -6.356111111111112,
-    "finalSpacePct": -0.35331356926687674
+    "finalSpacePct": -0.35331356926687674,
+    "amazonImageLocal": "assets/images/8500b25d45222314.jpg",
+    "offerImageLocal": "assets/images/1a7152c77ecd9a10.jpg"
   },
   {
     "asin": "B092RCV23R",
@@ -1307,7 +1387,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 13.488888888888884,
-    "finalSpacePct": 0.26988573207060595
+    "finalSpacePct": 0.26988573207060595,
+    "amazonImageLocal": "assets/images/9d37c2fb1df6445f.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B07WLQTCRH",
@@ -1338,7 +1420,9 @@
     ],
     "soldOut": 317,
     "finalSpaceUsd": 89.94666666666667,
-    "finalSpacePct": 0.708241469816273
+    "finalSpacePct": 0.708241469816273,
+    "amazonImageLocal": "assets/images/012be37c8fd7c1d8.jpg",
+    "offerImageLocal": "assets/images/61a4e648013304a6.jpg"
   },
   {
     "asin": "B07Y91NH67",
@@ -1370,7 +1454,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 13.13611111111111,
-    "finalSpacePct": 0.4238822559248503
+    "finalSpacePct": 0.4238822559248503,
+    "amazonImageLocal": "assets/images/4b17297b9e643d5e.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B09HWYBCXQ",
@@ -1401,7 +1487,9 @@
     ],
     "soldOut": 21,
     "finalSpaceUsd": 19.082222222222224,
-    "finalSpacePct": 0.47717484926787257
+    "finalSpacePct": 0.47717484926787257,
+    "amazonImageLocal": "assets/images/caad51db03dd1fa4.jpg",
+    "offerImageLocal": "assets/images/2f899a9d06aedf22.jpg"
   },
   {
     "asin": "B09ZBF3856",
@@ -1433,7 +1521,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 243.31777777777776,
-    "finalSpacePct": 0.7603680555555555
+    "finalSpacePct": 0.7603680555555555,
+    "amazonImageLocal": "assets/images/e1f02f561ef76d94.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B09334MS4Y",
@@ -1464,7 +1554,9 @@
     ],
     "soldOut": 1534,
     "finalSpaceUsd": 43.23444444444444,
-    "finalSpacePct": 0.6177231668016065
+    "finalSpacePct": 0.6177231668016065,
+    "amazonImageLocal": "assets/images/a03f19df654a3025.jpg",
+    "offerImageLocal": "assets/images/2ddf20e72b7bef5d.jpg"
   },
   {
     "asin": "B0DDKXGQSJ",
@@ -1496,7 +1588,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 20.118888888888886,
-    "finalSpacePct": 0.33537070993313695
+    "finalSpacePct": 0.33537070993313695,
+    "amazonImageLocal": "assets/images/cd4523c7da8a1fa0.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B0DDKPJH5D",
@@ -1527,7 +1621,9 @@
     ],
     "soldOut": 431,
     "finalSpaceUsd": 2.0922222222222215,
-    "finalSpacePct": 0.13084566743103324
+    "finalSpacePct": 0.13084566743103324,
+    "amazonImageLocal": "assets/images/c48db870d6da8d4b.jpg",
+    "offerImageLocal": "assets/images/95573da86860d31c.jpg"
   },
   {
     "asin": "B0CF44XRS9",
@@ -1560,7 +1656,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 43.52944444444444,
-    "finalSpacePct": 0.5804699885910714
+    "finalSpacePct": 0.5804699885910714,
+    "amazonImageLocal": "assets/images/5f85b61e49cf5279.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0DYVC2781",
@@ -1592,7 +1690,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 5.346111111111111,
-    "finalSpacePct": 0.26743927519315214
+    "finalSpacePct": 0.26743927519315214,
+    "amazonImageLocal": "assets/images/39d2edfed2b429c7.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B0F9YMTGSC",
@@ -1624,7 +1724,9 @@
     ],
     "soldOut": 79,
     "finalSpaceUsd": 5.730000000000002,
-    "finalSpacePct": 0.2873620862587764
+    "finalSpacePct": 0.2873620862587764,
+    "amazonImageLocal": "assets/images/f6efba10570680df.jpg",
+    "offerImageLocal": "assets/images/0ae4810a05c207bf.jpg"
   },
   {
     "asin": "B0DYNZJ3G1",
@@ -1656,7 +1758,9 @@
     ],
     "soldOut": 79,
     "finalSpaceUsd": 106.88000000000001,
-    "finalSpacePct": 0.7173154362416108
+    "finalSpacePct": 0.7173154362416108,
+    "amazonImageLocal": "assets/images/0162b834429e8389.jpg",
+    "offerImageLocal": "assets/images/0ae4810a05c207bf.jpg"
   },
   {
     "asin": "B07YT4TMS6",
@@ -1689,7 +1793,9 @@
     ],
     "soldOut": 19,
     "finalSpaceUsd": 37.343888888888884,
-    "finalSpacePct": 0.5338654594551663
+    "finalSpacePct": 0.5338654594551663,
+    "amazonImageLocal": "assets/images/543d02f0eeeb2552.jpg",
+    "offerImageLocal": "assets/images/1a7152c77ecd9a10.jpg"
   },
   {
     "asin": "B0D9J177XN",
@@ -1721,7 +1827,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 36.09777777777777,
-    "finalSpacePct": 0.5554358790241233
+    "finalSpacePct": 0.5554358790241233,
+    "amazonImageLocal": "assets/images/b661eb9ccb6eeb0e.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0DZ6HLDHK",
@@ -1754,7 +1862,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 5.526388888888889,
-    "finalSpacePct": 0.14173862243880195
+    "finalSpacePct": 0.14173862243880195,
+    "amazonImageLocal": "assets/images/d5a85934f0b2adec.jpg",
+    "offerImageLocal": "assets/images/c4d8493d48b746c0.jpg"
   },
   {
     "asin": "B0CSJ1R7JX",
@@ -1787,7 +1897,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 2.639444444444443,
-    "finalSpacePct": 0.1320382413428936
+    "finalSpacePct": 0.1320382413428936,
+    "amazonImageLocal": "assets/images/474f884f545bf996.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0G7HLM3SX",
@@ -1820,7 +1932,9 @@
     ],
     "soldOut": 79,
     "finalSpaceUsd": 28.296666666666663,
-    "finalSpacePct": 0.5662730971916483
+    "finalSpacePct": 0.5662730971916483,
+    "amazonImageLocal": "assets/images/8a5e022e92c83854.jpg",
+    "offerImageLocal": "assets/images/0ae4810a05c207bf.jpg"
   },
   {
     "asin": "B018T909XG",
@@ -1852,7 +1966,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 5.626111111111109,
-    "finalSpacePct": 0.2962670411327598
+    "finalSpacePct": 0.2962670411327598,
+    "amazonImageLocal": "assets/images/ec9ed8b137d11d8a.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B073WFLD35",
@@ -1883,7 +1999,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 20.996111111111112,
-    "finalSpacePct": 0.4772928190750423
+    "finalSpacePct": 0.4772928190750423,
+    "amazonImageLocal": "assets/images/b09a65c78d94520e.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B00N5F9NMS",
@@ -1915,7 +2033,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 17.669444444444444,
-    "finalSpacePct": 0.44184657275429967
+    "finalSpacePct": 0.44184657275429967,
+    "amazonImageLocal": "assets/images/5c8969e8c03d659d.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0FQN8TJ5S",
@@ -1946,7 +2066,9 @@
     ],
     "soldOut": 21,
     "finalSpaceUsd": 23.942222222222224,
-    "finalSpacePct": 0.5321676421920921
+    "finalSpacePct": 0.5321676421920921,
+    "amazonImageLocal": "assets/images/97c1b2db85afaf64.jpg",
+    "offerImageLocal": "assets/images/2f899a9d06aedf22.jpg"
   },
   {
     "asin": "B07HSKFGYQ",
@@ -1977,7 +2099,9 @@
     ],
     "soldOut": 850,
     "finalSpaceUsd": 186.64333333333335,
-    "finalSpacePct": 0.7466031974612318
+    "finalSpacePct": 0.7466031974612318,
+    "amazonImageLocal": "assets/images/b09991726c627ddc.jpg",
+    "offerImageLocal": "assets/images/914139b07d33fc41.jpg"
   },
   {
     "asin": "B0FJ7GLHQH",
@@ -2008,7 +2132,9 @@
     ],
     "soldOut": 317,
     "finalSpaceUsd": 110.78666666666669,
-    "finalSpacePct": 0.7386270195790832
+    "finalSpacePct": 0.7386270195790832,
+    "amazonImageLocal": "assets/images/ac725405f43ebca1.jpg",
+    "offerImageLocal": "assets/images/61a4e648013304a6.jpg"
   },
   {
     "asin": "B0GGQHC835",
@@ -2041,7 +2167,9 @@
     ],
     "soldOut": 79,
     "finalSpaceUsd": 9.746666666666666,
-    "finalSpacePct": 0.32499722129598757
+    "finalSpacePct": 0.32499722129598757,
+    "amazonImageLocal": "assets/images/74cf0ae1c6585e08.jpg",
+    "offerImageLocal": "assets/images/0ae4810a05c207bf.jpg"
   },
   {
     "asin": "B0G34PSQBS",
@@ -2073,7 +2201,9 @@
     ],
     "soldOut": 850,
     "finalSpaceUsd": 88.29333333333332,
-    "finalSpacePct": 0.7359004278490858
+    "finalSpacePct": 0.7359004278490858,
+    "amazonImageLocal": "assets/images/62d0fc0d82bd3b5a.jpg",
+    "offerImageLocal": "assets/images/914139b07d33fc41.jpg"
   },
   {
     "asin": "B0GTDWHTYV",
@@ -2106,7 +2236,9 @@
     ],
     "soldOut": 79,
     "finalSpaceUsd": 32.92666666666667,
-    "finalSpacePct": 0.5779650108244105
+    "finalSpacePct": 0.5779650108244105,
+    "amazonImageLocal": "assets/images/fad089aa60fdf7f4.jpg",
+    "offerImageLocal": "assets/images/0ae4810a05c207bf.jpg"
   },
   {
     "asin": "B0GJ4WHGX7",
@@ -2138,7 +2270,9 @@
     ],
     "soldOut": 1,
     "finalSpaceUsd": 2.014166666666668,
-    "finalSpacePct": 0.09591269841269848
+    "finalSpacePct": 0.09591269841269848,
+    "amazonImageLocal": "assets/images/62d0fc0d82bd3b5a.jpg",
+    "offerImageLocal": "assets/images/87f31583317e91e2.jpg"
   },
   {
     "asin": "B0FNR22GVY",
@@ -2171,7 +2305,9 @@
     ],
     "soldOut": 139,
     "finalSpaceUsd": 10.628888888888891,
-    "finalSpacePct": 0.23111304389843207
+    "finalSpacePct": 0.23111304389843207,
+    "amazonImageLocal": "assets/images/fd17c5a96f6b9d56.jpg",
+    "offerImageLocal": "assets/images/76839c83e6581e3f.jpg"
   },
   {
     "asin": "B0F1TQSTVR",
@@ -2201,7 +2337,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 11.082777777777778,
-    "finalSpacePct": 0.3695491089622467
+    "finalSpacePct": 0.3695491089622467,
+    "amazonImageLocal": "assets/images/59b002f457c3a677.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0C8HPJW4J",
@@ -2233,7 +2371,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 110.38777777777776,
-    "finalSpacePct": 0.6183842797477888
+    "finalSpacePct": 0.6183842797477888,
+    "amazonImageLocal": "assets/images/d2a42929c7ece0a9.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B06XRXC6DV",
@@ -2265,7 +2405,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 97.24777777777777,
-    "finalSpacePct": 0.6435987940289727
+    "finalSpacePct": 0.6435987940289727,
+    "amazonImageLocal": "assets/images/1e5f78ade5856e7a.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B000GWK2X2",
@@ -2296,7 +2438,9 @@
     ],
     "soldOut": 8673,
     "finalSpaceUsd": 23.29111111111111,
-    "finalSpacePct": 0.5824233836236836
+    "finalSpacePct": 0.5824233836236836,
+    "amazonImageLocal": "assets/images/853cae2798a66aab.jpg",
+    "offerImageLocal": "assets/images/92b86bc36957880c.jpg"
   },
   {
     "asin": "B0170TFNXM",
@@ -2327,7 +2471,9 @@
     ],
     "soldOut": 850,
     "finalSpaceUsd": 66.26333333333332,
-    "finalSpacePct": 0.6626996032936626
+    "finalSpacePct": 0.6626996032936626,
+    "amazonImageLocal": "assets/images/a9947a948c7fdf8e.jpg",
+    "offerImageLocal": "assets/images/914139b07d33fc41.jpg"
   },
   {
     "asin": "B00EXLOVU2",
@@ -2358,7 +2504,9 @@
     ],
     "soldOut": 21,
     "finalSpaceUsd": 28.232222222222223,
-    "finalSpacePct": 0.513406477945485
+    "finalSpacePct": 0.513406477945485,
+    "amazonImageLocal": "assets/images/9016d90f6f51ca8d.jpg",
+    "offerImageLocal": "assets/images/2f899a9d06aedf22.jpg"
   },
   {
     "asin": "B08XM1B6ZX",
@@ -2391,7 +2539,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 332.1633333333333,
-    "finalSpacePct": 0.7464344569288389
+    "finalSpacePct": 0.7464344569288389,
+    "amazonImageLocal": "assets/images/c7dcf0e5bb0c2286.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0C3DFHVQ6",
@@ -2423,7 +2573,9 @@
     ],
     "soldOut": 63,
     "finalSpaceUsd": 3.7188888888888805,
-    "finalSpacePct": 0.06525511298278436
+    "finalSpacePct": 0.06525511298278436,
+    "amazonImageLocal": "assets/images/4c1f4daa7de08648.jpg",
+    "offerImageLocal": "assets/images/e04768b505959c3d.jpg"
   },
   {
     "asin": "B0D2H94CD1",
@@ -2454,7 +2606,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 33.54944444444445,
-    "finalSpacePct": 0.42473027528097795
+    "finalSpacePct": 0.42473027528097795,
+    "amazonImageLocal": "assets/images/6e81e34ca62090ce.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B08S1TV68Y",
@@ -2487,7 +2641,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 51.16499999999999,
-    "finalSpacePct": 0.6020120014119308
+    "finalSpacePct": 0.6020120014119308,
+    "amazonImageLocal": "assets/images/dbec6b23d3ef3792.jpg",
+    "offerImageLocal": "assets/images/599c1b91d5d266a5.jpg"
   },
   {
     "asin": "B0GHRYW41T",
@@ -2518,7 +2674,9 @@
     ],
     "soldOut": 71,
     "finalSpaceUsd": 27.849999999999998,
-    "finalSpacePct": 0.714102564102564
+    "finalSpacePct": 0.714102564102564,
+    "amazonImageLocal": "assets/images/b5cd2609fca1396d.jpg",
+    "offerImageLocal": "assets/images/7994a697a094a28d.jpg"
   },
   {
     "asin": "B0D1HTY3CS",
@@ -2550,7 +2708,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 87.60944444444443,
-    "finalSpacePct": 0.5842577155348079
+    "finalSpacePct": 0.5842577155348079,
+    "amazonImageLocal": "assets/images/be12776e701f0db4.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0F9WBM8H3",
@@ -2582,7 +2742,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 74.59777777777778,
-    "finalSpacePct": 0.5328793326507448
+    "finalSpacePct": 0.5328793326507448,
+    "amazonImageLocal": "assets/images/3cac96de7bb2b24e.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0F8B9CDS6",
@@ -2613,7 +2775,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 103.25777777777778,
-    "finalSpacePct": 0.645401448701655
+    "finalSpacePct": 0.645401448701655,
+    "amazonImageLocal": "assets/images/06394ebbed621faf.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0C9PLHMSB",
@@ -2644,7 +2808,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 8.72833333333333,
-    "finalSpacePct": 0.36383215228567445
+    "finalSpacePct": 0.36383215228567445,
+    "amazonImageLocal": "assets/images/fa8f9d77e5db3df0.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GH7V211Q",
@@ -2675,7 +2841,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 64.97777777777779,
-    "finalSpacePct": 0.4998675111760734
+    "finalSpacePct": 0.4998675111760734,
+    "amazonImageLocal": "assets/images/7af61a02b9f5a17d.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0FBWFB42X",
@@ -2706,7 +2874,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 43.757777777777775,
-    "finalSpacePct": 0.5470406022975094
+    "finalSpacePct": 0.5470406022975094,
+    "amazonImageLocal": "assets/images/cb0800329223fcbf.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0FC6YYG6F",
@@ -2738,7 +2908,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 137.1594444444445,
-    "finalSpacePct": 0.6858315137979123
+    "finalSpacePct": 0.6858315137979123,
+    "amazonImageLocal": "assets/images/dad1a6bf2174b280.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0F2F3B2ZS",
@@ -2770,7 +2942,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 31.269444444444446,
-    "finalSpacePct": 0.5212442814543164
+    "finalSpacePct": 0.5212442814543164,
+    "amazonImageLocal": "assets/images/b2b65288e2cb4fbd.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0DVLQVZC2",
@@ -2801,7 +2975,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 47.90777777777779,
-    "finalSpacePct": 0.48401472800341266
+    "finalSpacePct": 0.48401472800341266,
+    "amazonImageLocal": "assets/images/f1df8dda9f277191.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0FB337JMT",
@@ -2832,7 +3008,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 85.03777777777776,
-    "finalSpacePct": 0.6075428861740213
+    "finalSpacePct": 0.6075428861740213,
+    "amazonImageLocal": "assets/images/dc21caedf3d108e5.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0FVVGF99S",
@@ -2863,7 +3041,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 61.86777777777777,
-    "finalSpacePct": 0.618739651742952
+    "finalSpacePct": 0.618739651742952,
+    "amazonImageLocal": "assets/images/c1009540364ce217.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0FC69YD1M",
@@ -2895,7 +3075,9 @@
     ],
     "soldOut": 26,
     "finalSpaceUsd": 13.699444444444444,
-    "finalSpacePct": 0.2537404046016752
+    "finalSpacePct": 0.2537404046016752,
+    "amazonImageLocal": "assets/images/d9e29e9a12b9ba73.jpg",
+    "offerImageLocal": "assets/images/44979fc3e84c5465.jpg"
   },
   {
     "asin": "B0G5N85XRY",
@@ -2927,7 +3109,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 21.77777777777778,
-    "finalSpacePct": 0.43564268409237406
+    "finalSpacePct": 0.43564268409237406,
+    "amazonImageLocal": "assets/images/04eb2500d9b70824.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0CRDRHFDP",
@@ -2959,7 +3143,9 @@
     ],
     "soldOut": 3920,
     "finalSpaceUsd": 10.866111111111108,
-    "finalSpacePct": 0.49413874993683987
+    "finalSpacePct": 0.49413874993683987,
+    "amazonImageLocal": "assets/images/ba4043dd911f7d64.jpg",
+    "offerImageLocal": "assets/images/e34be0e6f80b4883.jpg"
   },
   {
     "asin": "B0CHTCDFN9",
@@ -2990,7 +3176,9 @@
     ],
     "soldOut": 771,
     "finalSpaceUsd": 10.153055555555557,
-    "finalSpacePct": 0.48417050813331225
+    "finalSpacePct": 0.48417050813331225,
+    "amazonImageLocal": "assets/images/681a362f081c6d0b.jpg",
+    "offerImageLocal": "assets/images/e1cd3b081f12724a.jpg"
   },
   {
     "asin": "B0CHFBHM29",
@@ -3020,7 +3208,9 @@
     ],
     "soldOut": 6027,
     "finalSpaceUsd": 14.726666666666665,
-    "finalSpacePct": 0.44666868870690524
+    "finalSpacePct": 0.44666868870690524,
+    "amazonImageLocal": "assets/images/fe21dedf7627f95d.jpg",
+    "offerImageLocal": "assets/images/ad2e3b76a31ab85d.jpg"
   },
   {
     "asin": "B0CQKJVLJN",
@@ -3051,7 +3241,9 @@
     ],
     "soldOut": 212,
     "finalSpaceUsd": 18.167777777777783,
-    "finalSpacePct": 0.34944754333098255
+    "finalSpacePct": 0.34944754333098255,
+    "amazonImageLocal": "assets/images/f91eba32b3f4fada.jpg",
+    "offerImageLocal": "assets/images/999541990a29e407.jpg"
   },
   {
     "asin": "B0B2MTLSLN",
@@ -3082,7 +3274,9 @@
     ],
     "soldOut": 3920,
     "finalSpaceUsd": 20.73611111111111,
-    "finalSpacePct": 0.5742484384134896
+    "finalSpacePct": 0.5742484384134896,
+    "amazonImageLocal": "assets/images/223ced5c95a1a0e5.jpg",
+    "offerImageLocal": "assets/images/e34be0e6f80b4883.jpg"
   },
   {
     "asin": "B0FBLNF2KD",
@@ -3112,7 +3306,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 20.97277777777778,
-    "finalSpacePct": 0.48785247215114624
+    "finalSpacePct": 0.48785247215114624,
+    "amazonImageLocal": "assets/images/27ae3117b31d467e.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0CTC7B95X",
@@ -3144,7 +3340,9 @@
     ],
     "soldOut": 2591,
     "finalSpaceUsd": 12.316111111111113,
-    "finalSpacePct": 0.46318582591617574
+    "finalSpacePct": 0.46318582591617574,
+    "amazonImageLocal": "assets/images/7b37035191c51056.jpg",
+    "offerImageLocal": "assets/images/4a8235105fce9945.jpg"
   },
   {
     "asin": "B0FG2VN4M8",
@@ -3177,7 +3375,9 @@
     ],
     "soldOut": 2831,
     "finalSpaceUsd": 13.259444444444446,
-    "finalSpacePct": 0.45737993944271976
+    "finalSpacePct": 0.45737993944271976,
+    "amazonImageLocal": "assets/images/a32ae223ec2a57e6.jpg",
+    "offerImageLocal": "assets/images/6f9a962d856e131a.jpg"
   },
   {
     "asin": "B0FNWQQDGC",
@@ -3210,7 +3410,9 @@
     ],
     "soldOut": 2831,
     "finalSpaceUsd": 16.39944444444445,
-    "finalSpacePct": 0.49710349937691567
+    "finalSpacePct": 0.49710349937691567,
+    "amazonImageLocal": "assets/images/b63d99b3dd14c880.jpg",
+    "offerImageLocal": "assets/images/6f9a962d856e131a.jpg"
   },
   {
     "asin": "B0G33TR76N",
@@ -3241,7 +3443,9 @@
     ],
     "soldOut": 771,
     "finalSpaceUsd": 18.033055555555556,
-    "finalSpacePct": 0.5466218719477283
+    "finalSpacePct": 0.5466218719477283,
+    "amazonImageLocal": "assets/images/01ecef5bc2acfab8.jpg",
+    "offerImageLocal": "assets/images/e1cd3b081f12724a.jpg"
   },
   {
     "asin": "B0GD17PCPB",
@@ -3274,7 +3478,9 @@
     ],
     "soldOut": 2831,
     "finalSpaceUsd": 15.269444444444439,
-    "finalSpacePct": 0.4927216664873972
+    "finalSpacePct": 0.4927216664873972,
+    "amazonImageLocal": "assets/images/bf8cbf859a7e735a.jpg",
+    "offerImageLocal": "assets/images/6f9a962d856e131a.jpg"
   },
   {
     "asin": "B0FBG5W85J",
@@ -3307,7 +3513,9 @@
     ],
     "soldOut": 2831,
     "finalSpaceUsd": 27.519444444444446,
-    "finalSpacePct": 0.491506419797186
+    "finalSpacePct": 0.491506419797186,
+    "amazonImageLocal": "assets/images/0f987d98b6e57cb7.jpg",
+    "offerImageLocal": "assets/images/6f9a962d856e131a.jpg"
   },
   {
     "asin": "B0BW5SDV1M",
@@ -3340,7 +3548,9 @@
     ],
     "soldOut": 311,
     "finalSpaceUsd": 17.52111111111111,
-    "finalSpacePct": 0.47367156288486373
+    "finalSpacePct": 0.47367156288486373,
+    "amazonImageLocal": "assets/images/2d5ea58336e2bac5.jpg",
+    "offerImageLocal": "assets/images/f8d227870b781f3c.jpg"
   },
   {
     "asin": "B0917HZ6FN",
@@ -3370,7 +3580,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 18.99277777777778,
-    "finalSpacePct": 0.6333036938238673
+    "finalSpacePct": 0.6333036938238673,
+    "amazonImageLocal": "assets/images/0ca346edf2359104.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B01GHSBKOS",
@@ -3400,7 +3612,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 38.56277777777778,
-    "finalSpacePct": 0.551054269473818
+    "finalSpacePct": 0.551054269473818,
+    "amazonImageLocal": "assets/images/a1d4b59944dfc013.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B07922PC5X",
@@ -3430,7 +3644,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 27.961111111111105,
-    "finalSpacePct": 0.4112532888823519
+    "finalSpacePct": 0.4112532888823519,
+    "amazonImageLocal": "assets/images/8b308e32825b210f.jpg",
+    "offerImageLocal": "assets/images/0f195cb37f861f03.jpg"
   },
   {
     "asin": "B081W9LGL2",
@@ -3460,7 +3676,9 @@
     ],
     "soldOut": 668,
     "finalSpaceUsd": 104.87472222222223,
-    "finalSpacePct": 0.5826697162188023
+    "finalSpacePct": 0.5826697162188023,
+    "amazonImageLocal": "assets/images/dacb0d049d148b22.jpg",
+    "offerImageLocal": "assets/images/ed5250f4e1e24561.jpg"
   },
   {
     "asin": "B01MY4NI2D",
@@ -3490,7 +3708,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 55.13277777777779,
-    "finalSpacePct": 0.6895907164199848
+    "finalSpacePct": 0.6895907164199848,
+    "amazonImageLocal": "assets/images/9e655197cb15f7d4.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B086PZG7S6",
@@ -3521,7 +3741,9 @@
     ],
     "soldOut": 180,
     "finalSpaceUsd": 4.964444444444442,
-    "finalSpacePct": 0.29219802498201547
+    "finalSpacePct": 0.29219802498201547,
+    "amazonImageLocal": "assets/images/aff8a2341001496d.jpg",
+    "offerImageLocal": "assets/images/d99f20f8159399c1.jpg"
   },
   {
     "asin": "B08WKVF837",
@@ -3551,7 +3773,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 7.222777777777778,
-    "finalSpacePct": 0.40783612522742957
+    "finalSpacePct": 0.40783612522742957,
+    "amazonImageLocal": "assets/images/06d0cce874324a1e.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B07FHXLKH5",
@@ -3582,7 +3806,9 @@
     ],
     "soldOut": 180,
     "finalSpaceUsd": 6.774444444444443,
-    "finalSpacePct": 0.3571135711357113
+    "finalSpacePct": 0.3571135711357113,
+    "amazonImageLocal": "assets/images/9866f0f8010832cb.jpg",
+    "offerImageLocal": "assets/images/d99f20f8159399c1.jpg"
   },
   {
     "asin": "B07T5KRSPH",
@@ -3613,7 +3839,9 @@
     ],
     "soldOut": 180,
     "finalSpaceUsd": 6.824444444444442,
-    "finalSpacePct": 0.3593704288806973
+    "finalSpacePct": 0.3593704288806973,
+    "amazonImageLocal": "assets/images/8f55ef6ec53ae2b8.jpg",
+    "offerImageLocal": "assets/images/d99f20f8159399c1.jpg"
   },
   {
     "asin": "B0DRK9P1VG",
@@ -3643,7 +3871,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 8.242777777777775,
-    "finalSpacePct": 0.3435922375063683
+    "finalSpacePct": 0.3435922375063683,
+    "amazonImageLocal": "assets/images/fabb46d5c7923749.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0DKZ7GY39",
@@ -3673,7 +3903,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 44.30277777777778,
-    "finalSpacePct": 0.6430944662182868
+    "finalSpacePct": 0.6430944662182868,
+    "amazonImageLocal": "assets/images/e3f8de78e23e82ac.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0G7KM3PFR",
@@ -3703,7 +3935,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 20.042777777777783,
-    "finalSpacePct": 0.4889674988479576
+    "finalSpacePct": 0.4889674988479576,
+    "amazonImageLocal": "assets/images/a8f7d13edcde0592.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0DRG5DC7J",
@@ -3733,7 +3967,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 21.832777777777782,
-    "finalSpacePct": 0.6423294433003172
+    "finalSpacePct": 0.6423294433003172,
+    "amazonImageLocal": "assets/images/c33e921a82014876.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B0BRRWPYTG",
@@ -3763,7 +3999,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 10.532777777777778,
-    "finalSpacePct": 0.5269023400589183
+    "finalSpacePct": 0.5269023400589183,
+    "amazonImageLocal": "assets/images/7efed42231c1ad77.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B0CRN6LX75",
@@ -3793,7 +4031,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 26.131111111111114,
-    "finalSpacePct": 0.4355911170380249
+    "finalSpacePct": 0.4355911170380249,
+    "amazonImageLocal": "assets/images/2d738b6a16250ba6.jpg",
+    "offerImageLocal": "assets/images/0f195cb37f861f03.jpg"
   },
   {
     "asin": "B0FJXLCW8Q",
@@ -3823,7 +4063,9 @@
     ],
     "soldOut": 1406,
     "finalSpaceUsd": 9.072777777777777,
-    "finalSpacePct": 0.4427905211214142
+    "finalSpacePct": 0.4427905211214142,
+    "amazonImageLocal": "assets/images/96864264d6686a67.jpg",
+    "offerImageLocal": "assets/images/6728640ddbc7d73a.jpg"
   },
   {
     "asin": "B0D6F5LWHF",
@@ -3853,7 +4095,9 @@
     ],
     "soldOut": 0,
     "finalSpaceUsd": 7.051111111111109,
-    "finalSpacePct": 0.19640978025379136
+    "finalSpacePct": 0.19640978025379136,
+    "amazonImageLocal": "assets/images/f29c992ed3cb26dc.jpg",
+    "offerImageLocal": "assets/images/0f195cb37f861f03.jpg"
   },
   {
     "asin": "B0GGHNZL3D",
@@ -3883,7 +4127,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 15.792777777777776,
-    "finalSpacePct": 0.49367858011184046
+    "finalSpacePct": 0.49367858011184046,
+    "amazonImageLocal": "assets/images/e84991891f8fcd64.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0F43SFMWT",
@@ -3913,7 +4159,9 @@
     ],
     "soldOut": 7142,
     "finalSpaceUsd": 62.57055555555556,
-    "finalSpacePct": 0.46382917387365125
+    "finalSpacePct": 0.46382917387365125,
+    "amazonImageLocal": "assets/images/d35622d4d58820e1.jpg",
+    "offerImageLocal": "assets/images/217e844da933a808.jpg"
   },
   {
     "asin": "B0C2HMQ218",
@@ -3943,7 +4191,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 26.872777777777785,
-    "finalSpacePct": 0.4799567383064437
+    "finalSpacePct": 0.4799567383064437,
+    "amazonImageLocal": "assets/images/1b51b246b3659390.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GFCJ5SLR",
@@ -3973,7 +4223,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 11.462777777777777,
-    "finalSpacePct": 0.3822199992590123
+    "finalSpacePct": 0.3822199992590123,
+    "amazonImageLocal": "assets/images/31830832f88d1d29.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GWD76H29",
@@ -4003,7 +4255,9 @@
     ],
     "soldOut": 4507,
     "finalSpaceUsd": 19.58777777777778,
-    "finalSpacePct": 0.5604514385630266
+    "finalSpacePct": 0.5604514385630266,
+    "amazonImageLocal": "assets/images/947deebc491031cb.jpg",
+    "offerImageLocal": "assets/images/0c5e9338c895d6e5.jpg"
   },
   {
     "asin": "B0GKH24SVT",
@@ -4034,7 +4288,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 32.80833333333334,
-    "finalSpacePct": 0.6076742606655554
+    "finalSpacePct": 0.6076742606655554,
+    "amazonImageLocal": "assets/images/bd616f7747d7c083.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GKGRKSZR",
@@ -4065,7 +4321,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 27.468333333333337,
-    "finalSpacePct": 0.6105430836482182
+    "finalSpacePct": 0.6105430836482182,
+    "amazonImageLocal": "assets/images/bd616f7747d7c083.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GK2M315S",
@@ -4096,7 +4354,9 @@
     ],
     "soldOut": 6533,
     "finalSpaceUsd": 24.837777777777784,
-    "finalSpacePct": 0.6901299743755983
+    "finalSpacePct": 0.6901299743755983,
+    "amazonImageLocal": "assets/images/d31bc87679e2e1f0.jpg",
+    "offerImageLocal": "assets/images/e78f45b35c12d536.jpg"
   },
   {
     "asin": "B0GGHRGB6L",
@@ -4126,7 +4386,9 @@
     ],
     "soldOut": 756,
     "finalSpaceUsd": 18.15277777777778,
-    "finalSpacePct": 0.5187990219427773
+    "finalSpacePct": 0.5187990219427773,
+    "amazonImageLocal": "assets/images/1b51b246b3659390.jpg",
+    "offerImageLocal": "assets/images/d93d7845924492f1.jpg"
   },
   {
     "asin": "B0GYQMNSDL",
@@ -4156,6 +4418,8 @@
     ],
     "soldOut": 4507,
     "finalSpaceUsd": 21.287777777777784,
-    "finalSpacePct": 0.5761238911441889
+    "finalSpacePct": 0.5761238911441889,
+    "amazonImageLocal": "assets/images/947deebc491031cb.jpg",
+    "offerImageLocal": "assets/images/0c5e9338c895d6e5.jpg"
   }
 ]
