@@ -1,12 +1,26 @@
-# Amazon 1688 Margin Report
+# Amazon Candidate Report
 
 This folder is a clean static GitHub Pages payload.
 
 Files:
 
-- `index.html` - browser report
-- `a-priority-1688-margin.json` - source data for later reuse
+- `index.html` - reusable browser report template
+- `data/report-data.json` - exported workbook data
+- `assets/images/` - optional cached Amazon product images
 - `.nojekyll` - disables Jekyll processing on GitHub Pages
+
+1688 matching is currently disabled. The page only renders Amazon candidate rows and the original price-structure fields from the workbook.
+
+Refresh workflow:
+
+```bash
+cd "/Users/xiaoyu/Documents/New project"
+/Users/xiaoyu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 scripts/export-amazon-report-data.py
+cd "/Users/xiaoyu/Documents/New project/publish/amazon-1688-margin-report"
+git add index.html data/report-data.json README.md
+git commit -m "Refresh report data"
+git push
+```
 
 Recommended GitHub Pages setup:
 
