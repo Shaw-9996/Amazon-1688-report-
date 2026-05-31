@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>外国人来华游学与升学中介商业拆解：重点6国</title>
+  <style>
+    :root {
+      --bg: #f5f1e8;
+      --panel: #fffdf8;
+      --ink: #14221f;
+      --text: #2f302d;
+      --muted: #706c63;
+      --line: #d8cdbd;
+      --green: #28715f;
+      --gold: #b88436;
+      --blue: #3c6685;
+      --soft: #ebe3d6;
+      --shadow: 0 18px 44px rgba(20, 34, 31, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 241, 232, .95);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand { color: var(--ink); font-weight: 800; white-space: nowrap; }
+    nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+    nav a {
+      padding: 6px 9px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    nav a:hover { background: var(--panel); border-color: var(--line); color: var(--ink); }
+    main { max-width: 1180px; margin: 0 auto; padding: 38px 22px 90px; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) 390px;
+      gap: 34px;
+      align-items: stretch;
+      padding: 42px 0 28px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .eyebrow::before { content: ""; width: 30px; height: 3px; background: var(--gold); display: block; }
+    h1 {
+      margin: 24px 0 18px;
+      max-width: 780px;
+      color: var(--ink);
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+    .hero p { margin: 0; max-width: 790px; color: var(--muted); font-size: 19px; }
+    .hero-panel {
+      background: var(--ink);
+      color: #fffdf8;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 380px;
+    }
+    .hero-panel h2 { margin: 0 0 14px; color: #e3bb72; font-size: 18px; }
+    .hero-panel p { color: #d8e2dd; font-size: 15px; }
+    .hero-panel ul { margin: 16px 0 0; padding-left: 20px; color: #d8e2dd; }
+    .hero-panel li { margin: 8px 0; }
+    section { scroll-margin-top: 76px; }
+    .section {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .section h2, .country h2 {
+      margin: 0 0 12px;
+      color: var(--ink);
+      font-size: 31px;
+      line-height: 1.2;
+    }
+    .section-lead { margin: 0 0 22px; max-width: 860px; color: var(--muted); font-size: 17px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
+    .card {
+      min-height: 160px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 18px;
+      transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .card h3 { margin: 0 0 9px; color: var(--ink); font-size: 21px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .tag { display: inline-flex; margin-bottom: 12px; padding: 4px 8px; color: #fff; background: var(--green); font-size: 12px; }
+    .tag.gold { background: var(--gold); }
+    .tag.blue { background: var(--blue); }
+    .matrix, .country {
+      margin-top: 24px;
+      padding: 26px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 12px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--soft); color: var(--ink); font-weight: 800; }
+    tr:last-child td { border-bottom: 0; }
+    .table-wrap { overflow-x: auto; margin: 14px 0 24px; border: 1px solid var(--line); }
+    .country-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 24px;
+      align-items: start;
+      margin-bottom: 22px;
+    }
+    .kpis { background: var(--ink); color: #fffdf8; padding: 18px; }
+    .kpis div { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.16); }
+    .kpis div:last-child { border-bottom: 0; }
+    .kpis span { color: #bacbc4; }
+    .kpis b { text-align: right; }
+    .plain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 10px 0 24px; }
+    .plain-grid div { background: #faf6ee; border: 1px solid var(--line); padding: 15px; }
+    .plain-grid b { color: var(--ink); }
+    .country h3 { margin: 0 0 10px; color: var(--ink); font-size: 20px; }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .summary div { background: #faf6ee; border: 1px solid var(--line); padding: 18px; }
+    .summary b { color: var(--ink); }
+    .source-list { margin: 6px 0 0; padding-left: 20px; color: var(--blue); font-size: 13px; }
+    .source-list a { text-decoration: underline; text-underline-offset: 3px; }
+    .back-top {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 13px;
+      font-size: 13px;
+    }
+    @media (max-width: 980px) {
+      .hero, .country-top, .summary { grid-template-columns: 1fr; }
+      .cards, .plain-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .topbar-inner { flex-direction: column; align-items: flex-start; }
+      nav { justify-content: flex-start; }
+      .cards, .plain-grid { grid-template-columns: 1fr; }
+      .matrix, .country { padding: 18px; }
+      h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">重点6国报告</a>
+      <nav>
+        <a href="#overview">首页</a><a href="#model">收费方式</a><a href="#work">中介工作</a>
+        <a href="#indonesia">印尼</a><a href="#malaysia">马来西亚</a><a href="#thailand">泰国</a>
+        <a href="#vietnam">越南</a><a href="#pakistan">巴基斯坦</a><a href="#india">印度</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Study in China business</span>
+        <h1>来华游学与升学中介生意，先看这6个国家</h1>
+        <p>这份报告只聚焦可优先推进的国家：印尼、马来西亚、泰国、越南、巴基斯坦、印度。核心问题不是“能卖多少钱”，而是要搞清楚：当地竞品是谁、他们主推什么项目、钱怎么收、我们作为中介到底要交付什么。</p>
+      </div>
+      <aside class="hero-panel">
+        <div>
+          <h2>一句话结论</h2>
+          <p>东南亚适合用短期访校、中文课和奖学金咨询做入口，再转本科/硕士申请。巴基斯坦和印度更像医学、工程申请生意，游学只是辅助，不是主产品。</p>
+          <ul>
+            <li>印尼、马来西亚、泰国、越南：优先做。</li>
+            <li>巴基斯坦：适合做 MBBS/工程申请和长期支持。</li>
+            <li>印度：有需求，但先做学校资质和医学路径核验。</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="overview" class="section">
+      <h2>首页：6个重点市场</h2>
+      <p class="section-lead">点击下面的国家卡片，可以直接跳到对应章节。这里用白话先讲清每个国家适合卖什么。</p>
+      <div class="cards">
+        <a class="card" href="#indonesia"><span class="tag">第一优先级</span><h3>印尼</h3><p>中文培训和来华升学链路已经成熟。适合卖“中文预备 + 访校营 + 申请服务”。</p></a>
+        <a class="card" href="#malaysia"><span class="tag">第一优先级</span><h3>马来西亚</h3><p>一边是华裔中文文化营，一边是普通学生申请中国大学。两个产品要分开卖。</p></a>
+        <a class="card" href="#thailand"><span class="tag">第一优先级</span><h3>泰国</h3><p>本地已经有中国留学代理。适合卖中文预科、奖学金申请和专业体验营。</p></a>
+        <a class="card" href="#vietnam"><span class="tag">第一优先级</span><h3>越南</h3><p>价格敏感，但学生愿意为奖学金申请和材料服务付费。适合标准化、低价跑量。</p></a>
+        <a class="card" href="#pakistan"><span class="tag gold">学历转化</span><h3>巴基斯坦</h3><p>核心是 MBBS、工程、奖学金和签证落地。可以做申请服务和在校支持包。</p></a>
+        <a class="card" href="#india"><span class="tag blue">谨慎推进</span><h3>印度</h3><p>需求在 MBBS 和工程，但必须先讲清资质、执业和签证问题，不适合高价游学。</p></a>
+      </div>
+    </section>
+
+    <section id="model" class="section">
+      <h2>收费方式：不要只报一个总价</h2>
+      <p class="section-lead">这类业务最好把费用拆开讲。客户更容易理解，也能减少后续纠纷。</p>
+      <div class="matrix">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>收费方式</th><th>适合产品</th><th>怎么收</th><th>说明</th></tr></thead>
+            <tbody>
+              <tr><td>免费咨询</td><td>所有国家</td><td>先免费评估</td><td>用来判断学生适不适合申请中国学校，顺便拿线索。</td></tr>
+              <tr><td>低价核验费</td><td>印度、巴基斯坦、越南</td><td>一次性小额收费</td><td>核验学校、奖学金、费用、医学资质，适合建立信任。</td></tr>
+              <tr><td>申请服务包</td><td>本科、硕士、MBBS、工程</td><td>固定服务费，分阶段收</td><td>这是最核心收入。建议分为评估、材料、录取后尾款。</td></tr>
+              <tr><td>成功后收费</td><td>奖学金、录取申请</td><td>拿到预录取或录取后收尾款</td><td>客户接受度高，但必须写清不保录、不保奖。</td></tr>
+              <tr><td>游学营打包价</td><td>访校营、中文营、专业体验营</td><td>按人或按团报价</td><td>把课程、住宿、活动、地接、保险、带队等打包。</td></tr>
+              <tr><td>渠道佣金</td><td>本地学校、中文机构、留学代理合作</td><td>按人头返佣或净价采购</td><td>适合印尼、马来西亚、泰国、越南做 B2B 渠道。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <h2>中介具体要做什么</h2>
+      <p class="section-lead">客户付钱不是为了听概念，而是为了有人把跨国申请和到中国落地这堆麻烦事处理掉。</p>
+      <div class="plain-grid">
+        <div><b>前期评估</b><br>看学生成绩、语言、预算、目标专业，判断能申请哪些学校。</div>
+        <div><b>项目核验</b><br>核对学校官网、奖学金覆盖范围、申请费、住宿费、专业资质。</div>
+        <div><b>材料准备</b><br>列清单，指导成绩单、学历证明、推荐信、个人陈述、研究计划。</div>
+        <div><b>申请执行</b><br>帮学生提交申请、跟进状态、补材料、确认录取和 JW 文件。</div>
+        <div><b>签证行前</b><br>解释 X1/X2/F 签证路径，准备行前清单、保险、机票和住宿建议。</div>
+        <div><b>中国落地</b><br>接机、报到、住宿登记、电话卡、银行卡、校园卡、体检提醒。</div>
+        <div><b>游学运营</b><br>安排中文课、访校、住宿、地接、活动、带队老师和每日反馈。</div>
+        <div><b>家长沟通</b><br>讲清价格、退款、风险、进度，尤其是未成年人和医学申请。</div>
+        <div><b>后续转化</b><br>访校后给学生出申请建议，把短期体验转成本科/硕士申请。</div>
+      </div>
+    </section>
+
+    <section id="indonesia" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">01 Indonesia</span><h2>印尼：最适合先跑起来的市场</h2><p>印尼已经有不少机构在做中文培训、HSK、来华升学和中国游学，说明需求是被验证过的。这里不要只卖一次游学，最好把它设计成“先体验中国学校，再转正式申请”。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>高</b></div><div><span>主产品</span><b>中文 + 访校 + 申请</b></div><div><span>收费方式</span><b>服务包 + 渠道佣金</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>Cerdas Bangsa College</td><td>Study in China、Study Tour、HSK、1+3 本科路径</td><td>主价格未公开，多用咨询成交</td><td>说明印尼家长看重老牌机构和中国大学资源。</td></tr>
+        <tr><td>CNY Academy</td><td>HSK、数学/物理中文预备、中国大学准备</td><td>HSK 课程约 Rp 2.6m-3.9m / 3个月</td><td>中文课适合作为低价入口，后面再转申请。</td></tr>
+        <tr><td>RMB Pare</td><td>HSK Camp、奖学金咨询、赴华准备</td><td>部分 HSK 项目从 Rp1.225m 起</td><td>下沉市场价格敏感，适合做渠道合作。</td></tr>
+        <tr><td>IndoPanda</td><td>HSK、CSCA、奖学金、Study Camp in China</td><td>多为询价，存在成功节点收费线索</td><td>产品链路和我们接近，需要靠中国端落地服务区分。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>10天中国访校营</td><td>按人打包价；本地渠道按人头返佣</td><td>组团、对接大学、安排中文课、住宿、地接、保险、家长日报。</td></tr>
+        <tr><td>HSK/中文预备</td><td>低价课包，或和本地机构分成</td><td>做课程衔接、学习报告、申请路径推荐。</td></tr>
+        <tr><td>本科/硕士/奖学金申请</td><td>固定服务包，分阶段收费</td><td>择校、材料、文书、申请系统、奖学金说明、签证行前。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://www.cerdasbangsa.co.id/">Cerdas Bangsa College</a></li><li><a href="https://www.cnyacademy.id/">CNY Academy</a></li><li><a href="https://rmbpare.id/">RMB Pare</a></li></ul>
+    </section>
+
+    <section id="malaysia" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">02 Malaysia</span><h2>马来西亚：华裔营和升学申请要分开做</h2><p>马来西亚有两类客户。华裔家庭更容易买中文、文化身份和中国体验；普通学生更关心中国大学、奖学金和就业。不要把这两类混成一个产品。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>高</b></div><div><span>主产品</span><b>升学申请 / 华裔营</b></div><div><span>收费方式</span><b>申请包 + 营地打包</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司/通道</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>E-Square Consultancy</td><td>中国大学申请、奖学金、签证、安置协助</td><td>服务费未公开，采用咨询制</td><td>客户接受顾问模式，要展示流程和成功案例。</td></tr>
+        <tr><td>Focus Education Malaysia</td><td>Malaysia to China University Application Service</td><td>价格未公开，靠内容获客</td><td>SEO内容和多语言说明页很重要。</td></tr>
+        <tr><td>MOHE / CSC 官方通道</td><td>中国政府奖学金、短期项目</td><td>官方申请不等于中介服务费</td><td>不能卖官方名额，只能卖材料、时间线、核验和落地服务。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>中国大学申请服务</td><td>本科/硕士/奖学金分层服务包</td><td>评估、选校、材料、申请、签证、行前和到校提醒。</td></tr>
+        <tr><td>14天华裔中文文化营</td><td>按人打包价，可做学校/社团团购</td><td>中文课、文化体验、名校参访、双语带队、保险、家长日报。</td></tr>
+        <tr><td>学校团访校项目</td><td>B2B按团报价</td><td>对接学校、安排行程、讲座、参访、证书和签证材料提示。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://www.e-square.com.my/en/">E-Square Consultancy</a></li><li><a href="https://www.focuseducation.com.my/malaysia-to-china-university-application-service">Focus Education</a></li><li><a href="https://www.mohe.gov.my/en/services/higher-education-funding/sponsorship-by-international-agencies-institutions/international-sponsorship-list/chinese-government-scholarship-csc-short-term-study-programme">Malaysia MOHE CSC</a></li></ul>
+    </section>
+
+    <section id="thailand" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">03 Thailand</span><h2>泰国：重点是中文预科、奖学金和专业体验</h2><p>泰国已经有不少中国留学顾问，主推中国大学、奖学金、1+4预科、无 HSK 入学等。这里适合用学校宣讲和专业体验营获客，再转申请。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>高</b></div><div><span>主产品</span><b>预科 + 奖学金申请</b></div><div><span>收费方式</span><b>咨询转服务包</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>CASC Chinese Abroad Study Center</td><td>中国大学申请、学校宣讲、升学咨询</td><td>价格未公开，重线下咨询</td><td>泰国市场要做泰语材料和本地说明会。</td></tr>
+        <tr><td>China U</td><td>中国奖学金、本科/硕士、无中文基础方案</td><td>价格未公开，强调奖学金</td><td>要把奖学金覆盖范围讲清楚，不要只说免费。</td></tr>
+        <tr><td>Jinbu Study in China</td><td>1+4预科、本科奖学金、短期中文</td><td>服务费询价，部分项目强调减免学费</td><td>1+4是重要产品，可以和中国大学语言中心合作。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>1+4中文预科 + 本科申请</td><td>预科和本科申请分阶段收费</td><td>语言评估、HSK路径、预科匹配、本科专业选择、奖学金说明。</td></tr>
+        <tr><td>中文 + 专业体验营</td><td>按人打包价，学校团可做团价</td><td>中文课、中医/商科/工程体验、大学参访、结业证书。</td></tr>
+        <tr><td>奖学金申请服务</td><td>固定服务费或录取后尾款</td><td>官方通道核验、材料、学习计划、推荐信、面试准备。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://www.casc.in.th/">CASC</a></li><li><a href="https://www.chinauinfo.com/china-u-news.html">China U</a></li><li><a href="https://jinbu-scholarship.com/">Jinbu</a></li></ul>
+    </section>
+
+    <section id="vietnam" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">04 Vietnam</span><h2>越南：价格敏感，但适合标准化跑量</h2><p>越南学生愿意为奖学金申请、材料整理和学校选择付费，但整体更看重价格。这里适合把服务做成清楚的三档，而不是卖高价定制。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>高</b></div><div><span>主产品</span><b>奖学金 / 本硕申请</b></div><div><span>收费方式</span><b>低价标准包</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>Riba.vn / Riba Edu</td><td>中国奖学金申请、本科/硕士/博士申请</td><td>普通支持约 500,000-1,500,000 VND；另有 10,000,000 VND 服务包线索</td><td>越南客户对明码标价更敏感，可以做基础、标准、深度三档。</td></tr>
+        <tr><td>本地 du học Trung Quốc 顾问</td><td>奖学金、本科/硕士、语言项目</td><td>多为询价制和社媒获客</td><td>越南语内容、社媒咨询和成功案例很重要。</td></tr>
+        <tr><td>中国大学官方项目</td><td>短期中文、本科硕士、自费/奖学金</td><td>学校费用直付，中介另收服务费</td><td>中介价值在选校、材料、翻译、签证和入学落地。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>奖学金申请服务</td><td>基础、标准、深度三档；按学校数量加价</td><td>奖学金筛选、材料清单、学习计划、系统提交、面试提醒。</td></tr>
+        <tr><td>7天低成本访校营</td><td>按人打包价，控制住宿和交通成本</td><td>大学参访、国际处讲座、奖学金说明、后续申请转化。</td></tr>
+        <tr><td>本硕申请标准包</td><td>申请前定金，录取后尾款</td><td>选校、材料、申请、签证指导、行前说明。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://riba.vn/dich-vu/ho-tro-apply-hoc-bong-trung-quoc/">Riba apply scholarship service</a></li><li><a href="https://riba.edu.vn/dich-vu/ho-tro-apply-hoc-bong-trung-quoc/">Riba Edu service page</a></li></ul>
+    </section>
+
+    <section id="pakistan" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">05 Pakistan</span><h2>巴基斯坦：本质是 MBBS/工程申请服务</h2><p>巴基斯坦不应该先做游学。客户真正关心的是医学、工程、奖学金、签证、接机和在校支持。这里可以做长期服务，而不是只赚一次申请费。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>中高</b></div><div><span>主产品</span><b>MBBS / 工程申请</b></div><div><span>收费方式</span><b>申请费 + 支持包</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>CAS Pakistan</td><td>MBBS、工程、商科、计算机、奖学金、签证、接机、在校支持</td><td>服务费未公开，强调学生规模、大学合作和代理佣金</td><td>巴基斯坦重视规模和授权背书，要准备大学合作清单和售后支持。</td></tr>
+        <tr><td>MTZ Visas</td><td>MBBS、奖学金、签证、材料认证、到校支持</td><td>服务费按项目变化，强调透明费用结构</td><td>费用表必须拆清学校费用、服务费和第三方费用。</td></tr>
+        <tr><td>NICE / MBBS cost guide</td><td>MBBS申请与在校支持</td><td>样本显示服务费 USD 1,500，录取后支付</td><td>可以参考“录取后付费 + 多年支持”的模式。</td></tr>
+        <tr><td>China Scholarship Network</td><td>中国奖学金申请</td><td>录取通知书后收费约 270K PKR</td><td>成功节点收费可行，但不保奖要写清楚。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>MBBS/工程申请包</td><td>申请前定金，录取后尾款；学校费用直付学校</td><td>学校资质、专业匹配、材料、录取、签证、JW文件、报到。</td></tr>
+        <tr><td>首年/多年在校支持包</td><td>买断制或年费制</td><td>家长沟通、续签提醒、住宿协调、学业预警、假期安排。</td></tr>
+        <tr><td>家长考察/低成本访校</td><td>按团报价，不作为主利润</td><td>医学院/工程学院参访、宿舍食堂、费用核验、校方见面。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://www.cas.moe/">CAS Pakistan</a></li><li><a href="https://mtzvisas.com/">MTZ Visas</a></li><li><a href="https://mbbsinchina.urdusky.com/study-china/the-real-cost-of-mbbs-in-china-2026-27-complete-fee-breakdown/">MBBS in China cost breakdown</a></li><li><a href="https://chinascholarshipnetwork.com/our-fee-services/">China Scholarship Network fees</a></li></ul>
+    </section>
+
+    <section id="india" class="country">
+      <div class="country-top">
+        <div><span class="eyebrow">06 India</span><h2>印度：先做资质核验，不要急着卖高价游学</h2><p>印度学生对中国 MBBS 和工程有需求，但这个市场更敏感。家长最关心中国学校是否靠谱、医学项目能不能回国衔接、签证和政策是否稳定。中介要先卖核验和解释，而不是先卖旅行体验。</p></div>
+        <div class="kpis"><div><span>优先级</span><b>谨慎</b></div><div><span>主产品</span><b>MBBS资质核验</b></div><div><span>收费方式</span><b>核验费 + 申请包</b></div></div>
+      </div>
+      <h3>主要竞品</h3>
+      <div class="table-wrap"><table><thead><tr><th>公司/平台</th><th>主推项目</th><th>价格结构</th><th>我们怎么学</th></tr></thead><tbody>
+        <tr><td>MedStudentBridge</td><td>西安交通大学 MBBS、NMC-compliant guidance、soft landing</td><td>成功收费，预录取后支付，具体金额需咨询</td><td>“学长带路”和到校软着陆是印度家长能理解的价值。</td></tr>
+        <tr><td>ChinaMBBS / CMEI类机构</td><td>MBBS申请、签证、到校安置</td><td>部分样本把首年学费、住宿、保险、注册等打包展示</td><td>费用必须拆开，不然容易被质疑隐藏收费。</td></tr>
+        <tr><td>SICAS / CUCAS</td><td>多校申请、标准/增值服务</td><td>SICAS 处理费 USD 50，Plus 服务 USD 3,000</td><td>平台价格是参照。普通中介要说明自己比平台多做什么。</td></tr>
+      </tbody></table></div>
+      <h3>适合卖的产品</h3>
+      <div class="table-wrap"><table><thead><tr><th>产品</th><th>怎么收费</th><th>中介要做什么</th></tr></thead><tbody>
+        <tr><td>MBBS资质核验报告</td><td>一次性核验费</td><td>核验学校官网、医学项目、授课语言、学制、NMC相关要求、总费用。</td></tr>
+        <tr><td>MBBS/工程申请服务</td><td>预录取前定金 + 录取后尾款</td><td>材料、申请、录取、签证、接机、住宿、报到。</td></tr>
+        <tr><td>学生落地陪伴包</td><td>首年服务包或买断制</td><td>入学前群服务、到校陪同、生活指导、家长沟通。</td></tr>
+      </tbody></table></div>
+      <ul class="source-list"><li><a href="https://medstudentbridge.com/">MedStudentBridge</a></li><li><a href="https://chinambbs.org.cn/fee.html">China MBBS fee sample</a></li><li><a href="https://www.sicas.com.cn/Student/Applying-Cost-on-SICAS-31.html">SICAS applying cost</a></li><li><a href="https://www.cucas.cn/subject/why_cucas.html">CUCAS fee comparison</a></li></ul>
+    </section>
+
+    <section class="section">
+      <h2>最后怎么推进</h2>
+      <div class="summary">
+        <div><b>先做东南亚。</b><br>印尼、马来西亚、泰国、越南更适合先跑。产品可以轻一点：访校营、中文体验、奖学金咨询、本硕申请服务。</div>
+        <div><b>南亚不要先卖游学。</b><br>巴基斯坦和印度要从 MBBS/工程申请、资质核验、签证和落地支持切入。游学可以有，但只是辅助信任。</div>
+        <div><b>网页不要只写价格。</b><br>要写清楚费用由哪些部分组成：学校费用、服务费、第三方费用、住宿交通、保险、签证、接机。</div>
+        <div><b>中介价值要说白。</b><br>我们不是替学生“找个学校”而已，而是把选校、材料、申请、签证、报到、落地这些事情一站式处理掉。</div>
+      </div>
+    </section>
+  </main>
+
+  <a class="back-top" href="#top">顶部</a>
+</body>
+</html>
